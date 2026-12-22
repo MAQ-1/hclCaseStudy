@@ -42,3 +42,8 @@ DEFAULT_LOCAL_BUFFER_DAYS = {
 HOLDING_COST_PER_UNIT_DAY_INR = None  # ASSUMED: optional
 TRANSFER_COST_PER_UNIT_INR = None     # ASSUMED: optional
 DAILY_PRODUCTION_CAPACITY = None      # ASSUMED: optional ceiling for what-if mode only
+
+# Demand surge rules (compare forecast daily avg vs earlier weeks' baseline)
+BASELINE_WEEKS = 4           # Number of prior weeks used as normal baseline
+SURGE_HIGH_RATIO = 1.25      # ASSUMED: +25% or more above baseline = High Surge
+SURGE_MODERATE_RATIO = 1.12  # ASSUMED: +12% to +25% above baseline = Moderate Surge
