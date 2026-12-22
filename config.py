@@ -47,3 +47,7 @@ DAILY_PRODUCTION_CAPACITY = None      # ASSUMED: optional ceiling for what-if mo
 BASELINE_WEEKS = 4           # Number of prior weeks used as normal baseline
 SURGE_HIGH_RATIO = 1.25      # ASSUMED: +25% or more above baseline = High Surge
 SURGE_MODERATE_RATIO = 1.12  # ASSUMED: +12% to +25% above baseline = Moderate Surge
+
+# Inventory shortage & overstock thresholds (Part 2: risk identification)
+CRITICAL_COVER_DAYS = 2      # ASSUMED: < 2 days cover (or 0 stock) = Critical
+OVERSTOCK_COVER_DAYS = 30    # ASSUMED: > 30 days cover = Overstock watch
