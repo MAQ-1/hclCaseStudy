@@ -1,0 +1,11 @@
+{
+  "source_file": "IIT_Supply_Chain_Hackathon_Dataset 1.xlsx",
+  "as_of_date": "2026-09-28",
+  "rows": {
+    "demand_inventory_clean": 2700,
+    "supplier_deliveries_clean": 540,
+    "operational_documents_clean": 20,
+    "receipt_reconciliation": 796,
+    "data_quality_issues": 7
+  }
+}

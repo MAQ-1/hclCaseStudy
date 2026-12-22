@@ -1,0 +1,8 @@
+Severity,Sheet,Issue_Type,Row_Count,Details
+WARNING,Demand_Inventory,missing_customer_orders,37,32 filled from exact in-stock Units_Sold; 5 on stockout days estimated via 7d rolling median (Demand_Clean).
+WARNING,Demand_Inventory,missing_units_received,22,"Raw left blank (DOC-014). Inferred values: 20 equal 0, 2 are nonzero."
+INFO,Demand_Inventory,untagged_stockout_rows,2,Closing_Stock == 0 but Notes lacks 'Stockout' text; captured by Is_Stockout flag.
+WARNING,Supplier_Deliveries,overdue_pending_pos,20,Open/Unconfirmed POs with Promised_Date on or before as-of date.
+INFO,Supplier_Deliveries,short_deliveries,190,Delivered_Units < Ordered_Units.
+INFO,Operational_Documents,superseded_documents,2,Kept for audit trail; excluded when filtering Is_Active == True.
+WARNING,Cross_Sheet,receipt_reconciliation_gap,796,Demand_Inventory receipts (74973 units) vs Supplier_Deliveries (68582 units) do not match 1:1. Do not silently merge.
